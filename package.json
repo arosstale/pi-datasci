@@ -5,7 +5,7 @@
   "keywords": ["pi-package", "pi-extension", "data-science", "statistics", "csv", "analysis", "outliers", "correlation"],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/arosstale/pi-datasci.git" },
+  "repository": { "type": "git", "url": "https://github.com/artale93/pi-datasci.git" },
   "extensions": ["extensions/pi-datasci.ts"],
   "pi": {
     "commands": ["datasci"],
