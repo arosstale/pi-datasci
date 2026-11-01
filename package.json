@@ -2,13 +2,52 @@
   "name": "@artale/pi-datasci",
   "version": "1.0.0",
   "description": "Data science toolkit. Profile datasets, correlation matrices, outlier detection, statistical summaries. CSV/JSON/JSONL support.",
-  "keywords": ["pi-package", "pi-extension", "data-science", "statistics", "csv", "analysis", "outliers", "correlation"],
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "data-science",
+    "statistics",
+    "csv",
+    "analysis",
+    "outliers",
+    "correlation"
+  ],
   "license": "MIT",
   "author": "artale",
-  "repository": { "type": "git", "url": "https://github.com/artale93/pi-datasci.git" },
-  "extensions": ["extensions/pi-datasci.ts"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://gitlab.com/artale93/gh-repo.git",
+    "directory": "packages/pi-datasci"
+  },
+  "extensions": [
+    "extensions/pi-datasci.ts"
+  ],
+  "scripts": {
+    "test": "pi -ne --no-tools -e \"extensions/pi-datasci.ts\" -p \"reply with one word: loaded\"",
+    "build": "echo \"build ok\""
+  },
   "pi": {
-    "commands": ["datasci"],
-    "tools": ["datasci_profile", "datasci_describe", "datasci_outliers"]
+    "extensions": [
+      "./extensions/pi-datasci.ts"
+    ]
+  },
+  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-datasci",
+  "bugs": {
+    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.0.0"
+  },
+  "files": [
+    "README.md",
+    "extensions/**/*",
+    "src/**/*",
+    "policy/**/*"
+  ],
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
   }
 }

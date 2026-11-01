@@ -14,7 +14,7 @@
  * 
  * Tools: datasci_profile, datasci_describe, datasci_outliers
  */
-import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
+import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 import { Type } from "@sinclair/typebox";
 import { existsSync, readFileSync } from "node:fs";
 import { extname, basename } from "node:path";
@@ -439,7 +439,7 @@ export default function (pi: ExtensionAPI) {
     parameters: Type.Object({
       path: Type.String({ description: "Path to data file (CSV, JSON, JSONL)" }),
     }),
-    execute: async (params) => {
+    execute: async (_toolCallId, params) => {
       if (!existsSync(params.path)) return `File not found: ${params.path}`;
       return JSON.stringify(profileData(params.path), null, 2);
     }
@@ -451,7 +451,7 @@ export default function (pi: ExtensionAPI) {
     parameters: Type.Object({
       path: Type.String({ description: "Path to data file (CSV, JSON, JSONL)" }),
     }),
-    execute: async (params) => {
+    execute: async (_toolCallId, params) => {
       if (!existsSync(params.path)) return `File not found: ${params.path}`;
       const profile = profileData(params.path);
       return JSON.stringify({
@@ -472,7 +472,7 @@ export default function (pi: ExtensionAPI) {
       path: Type.String({ description: "Path to data file" }),
       column: Type.Optional(Type.String({ description: "Specific column to check (default: all numeric)" })),
     }),
-    execute: async (params) => {
+    execute: async (_toolCallId, params) => {
       if (!existsSync(params.path)) return `File not found: ${params.path}`;
       const { headers, rows } = loadData(params.path);
       
