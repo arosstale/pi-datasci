@@ -1,6 +1,6 @@
 {
   "name": "@artale/pi-datasci",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Data science toolkit. Profile datasets, correlation matrices, outlier detection, statistical summaries. CSV/JSON/JSONL support.",
   "keywords": [
     "pi-package",
@@ -16,8 +16,7 @@
   "author": "artale",
   "repository": {
     "type": "git",
-    "url": "git+https://gitlab.com/artale93/gh-repo.git",
-    "directory": "packages/pi-datasci"
+    "url": "git+https://github.com/arosstale/pi-datasci.git"
   },
   "extensions": [
     "extensions/pi-datasci.ts"
@@ -31,9 +30,9 @@
       "./extensions/pi-datasci.ts"
     ]
   },
-  "homepage": "https://gitlab.com/artale93/gh-repo/-/tree/master/packages/pi-datasci",
+  "homepage": "https://github.com/arosstale/pi-datasci#readme",
   "bugs": {
-    "url": "https://gitlab.com/artale93/gh-repo/-/issues"
+    "url": "https://github.com/arosstale/pi-datasci/issues"
   },
   "publishConfig": {
     "access": "public"
